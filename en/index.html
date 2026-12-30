@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Filamento à Prova: filament tested on real parts</title>
+<meta name="description" content="I test 3D printing filament on real parts until the settings are perfect. Then I show everything: photos, video and a settings sheet.">
+<link rel="canonical" href="https://marcosropaviani-gif.github.io/filamento-a-prova/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://marcosropaviani-gif.github.io/filamento-a-prova/">
+<link rel="alternate" hreflang="en" href="https://marcosropaviani-gif.github.io/filamento-a-prova/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Filamento à Prova">
+<meta property="og:title" content="Filamento à Prova: filament put to the test">
+<meta property="og:description" content="I test 3D printing filament on real parts until the settings are perfect. Then I show everything: photos, video and a settings sheet.">
+<meta property="og:url" content="https://marcosropaviani-gif.github.io/filamento-a-prova/en/">
+<meta property="og:image" content="https://marcosropaviani-gif.github.io/filamento-a-prova/img/capa-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d46c8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="../estilo.css?v=a7966f0">
+</head>
+<body>
+<a class="pula" href="#teste">Skip to content</a>
+
+<header class="topo mesa">
+  <a class="marca" href="#inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg>Filamento à Prova</a>
+  <nav aria-label="Sections"><a href="#teste">Test</a><a href="#pecas">Parts</a><a href="#canal">Channel</a><a href="#marcas">For brands</a></nav>
+  <a class="lingua" href="../" lang="pt-BR" hreflang="pt-BR">Português</a>
+</header>
+
+<main id="inicio">
+<section class="hero mesa" aria-labelledby="nome">
+  <h1 class="so" id="nome">Filamento à Prova</h1>
+  <canvas id="cena" role="img" aria-label="A 3D printer printing the name Filamento à Prova, layer by layer" data-l="../img/letreiro.png"></canvas>
+  <div class="chapa"></div>
+  <div class="m abre">
+    <div>
+      <p class="frase">I test filament on real parts until the settings are perfect. Then I show everything: photos, video and a settings sheet. The name is Portuguese for “filament put to the test”.</p>
+      <p class="acoes"><a class="bot" href="#marcas">Send a spool</a><a class="lk" href="#teste">See the first test</a></p>
+    </div>
+    <div class="rolos">
+      <p id="hud">Tap a spool to change the colour.</p>
+      <div class="cores" role="group" aria-label="Filament colour"><button aria-pressed="true" aria-label="white" style="--c:#f4f3ee;--aba:#17191c"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button><button aria-pressed="false" aria-label="orange" style="--c:#ff6a13;--aba:#e9ebec"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button><button aria-pressed="false" aria-label="yellow" style="--c:#ffc81a;--aba:#e9ebec"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button><button aria-pressed="false" aria-label="red" style="--c:#e2332c;--aba:#17191c"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button><button aria-pressed="false" aria-label="black" style="--c:#1b1d20;--aba:#f1f0ea"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button><button aria-pressed="false" aria-label="pink" style="--c:#ff86b4;--aba:#f1f0ea"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#rolo"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="teste" id="teste">
+  <div class="m cab"><h2>The same part, four times</h2><p>Antlers printed in white PETG by Masterprint, a Brazilian brand. The tips are about 2 mm wide, the worst case for stringing, because the nozzle jumps between them all the time. I changed one thing at a time, and what fails here is the setting, not the filament.</p></div>
+  <div class="leque" id="leque"><figure class="pr"><img src="../img/teste_a.jpg" width="960" height="800" alt="Thin tips printed in white PETG with loose strings between them" style="object-position:50% 40%" loading="lazy"><button aria-expanded="false" aria-label="250 °C, 0.8 mm retraction"></button><figcaption><span class="cfg"><b>250 °C</b>0.8 mm retraction</span><p>Strings between the tips, fuzz on the sides and a burr on top.</p></figcaption><span class="ver ruim">Failed</span></figure><figure class="pr"><img src="../img/teste_b.jpg" width="960" height="800" alt="The same tips with a few strings" style="object-position:62% 40%" loading="lazy"><button aria-expanded="false" aria-label="235 °C, 0.8 mm retraction"></button><figcaption><span class="cfg"><b>235 °C</b>0.8 mm retraction</span><p>I only lowered the temperature. A few thin strings are left.</p></figcaption><span class="ver meio">Almost</span></figure><figure class="pr on"><img src="../img/teste_c.jpg" width="960" height="800" alt="The same tips with almost no strings" style="object-position:40% 40%" loading="lazy"><button aria-expanded="true" aria-label="235 °C, 1.2 mm retraction"></button><figcaption><span class="cfg"><b>235 °C</b>1.2 mm retraction</span><p>A little more retraction on every jump. Almost no strings at all.</p></figcaption><span class="ver boa">This one stays</span></figure><figure class="pr"><img src="../img/teste_d.jpg" width="960" height="800" alt="The same tips with fuzz and rings" style="object-position:50% 40%" loading="lazy"><button aria-expanded="false" aria-label="250 °C, 2.0 mm retraction"></button><figcaption><span class="cfg"><b>250 °C</b>2.0 mm retraction</span><p>Hot again, with even more retraction: fuzz, strings and rings on the surface.</p></figcaption><span class="ver ruim">Failed</span></figure></div>
+</section>
+
+<section class="m ficha" id="ficha">
+  <div class="rot" id="rot" data-f="0">
+    <h2>White PETG by Masterprint</h2>
+    <p class="sub">The sheet for the first spool. Tested on December 23, 2026, on an Elegoo Centauri Carbon 2 with a 0.4 mm nozzle.</p>
+    <div class="abas" role="group" aria-label="Type of part"><button aria-pressed="true">Thin tips</button><button aria-pressed="false">Technical part</button></div>
+    <dl class="gr"><div><dt>Nozzle</dt><dd class="a"><span class="v">235 °C</span><small>250 °C for the first millimetre only</small></dd><dd class="b"><span class="v">237 °C</span><small>250 °C for the first layers only</small></dd></div><div><dt>Retraction</dt><dd class="a"><span class="v">1.2 mm</span></dd><dd class="b"><span class="v">1.0 mm</span></dd></div><div><dt>Layer height</dt><dd class="a"><span class="v">0.2 mm</span></dd><dd class="b"><span class="v">0.12 mm</span></dd></div><div><dt>Outer wall</dt><dd class="a"><span class="v">160 mm/s</span><small>at most</small></dd><dd class="b"><span class="v">60 mm/s</span></dd></div></dl>
+    <dl class="li"><div><dt>Bed</dt><dd>70 °C, textured PEI plate</dd></div><div><dt>Flow</dt><dd>0.98</dd></div><div><dt>Fan</dt><dd>10 to 40%, off for the first 3 layers</dd></div></dl>
+    <button class="bot esc" id="copia">Copy the settings</button>
+  </div>
+  <div class="txt">
+    <h3>What this spool taught me</h3><p>At 250 °C it oozes on thin tips, and more retraction does not fix it. At 235 °C the strings almost disappear, and the surface gets slightly less smooth.</p>
+    <h3>What came out of it</h3><p>The vaccine tray below, with 1.2 mm walls: 68 g, 7 h 10 min of printing and 378 layers, at 237 °C. It finished in one piece.</p>
+    <h3>Where it came from</h3><p>This spool was bought, not provided. The brand did not pay for this sheet.</p>
+  </div>
+</section>
+
+<section class="pecas" id="pecas">
+  <div class="m">
+    <div class="cab"><h2>Engineering parts</h2><p>Each one started from a real problem and took caliper measurements, calculations and careful design before going to the printer. This is where a filament shows whether it can carry the weight, hold the screw and handle the cold.</p></div>
+    <div class="mos"><figure class="p1"><div class="foto f1"><img src="../img/suporte.jpg" width="1200" height="1185" alt="White holder carrying a portable X-ray unit on the column of a dental chair" loading="lazy"><img class="des" src="../img/desenho_suporte.jpg" alt="" loading="lazy"><button aria-pressed="false">See the design</button></div><figcaption><h3>Holder for a portable X-ray unit</h3><p>It holds the unit on the column of a dental chair without drilling anything. Calculated for 3 kg, with nuts embedded in the plastic.</p><p class="d">Seven versions. The cradle weighs 290 g and takes 14 h 37 min.</p></figcaption></figure><figure class="p2"><div class="foto f2"><img src="../img/capa_acesa.jpg" width="1100" height="687" alt="White cover on top of a refrigerator with the temperature display on" loading="lazy"></div><figcaption><h3>Cover for a refrigerator’s electrical panel</h3><p>It is 47 cm long, almost twice the printer’s bed. Two halves lock together, and the front and back slide into a groove.</p><p class="d">About 580 g and 16 hours.</p></figcaption></figure><figure class="p3"><div class="foto f3"><img src="../img/caixas.jpg" width="1090" height="811" alt="Three white cases with black icons on the lid" style="object-position:50% 62%" loading="lazy"></div><figcaption><h3>Cases for a temperature sensor</h3><p>The black icons sit inside the white lid, flush, with no sticker and a single nozzle.</p><p class="d">The black takes less than 1 g, in a single layer.</p></figcaption></figure><figure class="p4"><div class="foto f4"><img src="../img/bandeja.jpg" width="1500" height="633" alt="White slotted tray still on the printer bed with two dividers" style="object-position:40% 50%" loading="lazy"><img class="des" src="../img/desenho_bandeja.jpg" alt="" loading="lazy"><button aria-pressed="false">See the design</button></div><figcaption><h3>Vaccine tray</h3><p>The dividers move every 2 cm, and the openings let cold air through on every side.</p><p class="d">68 g, 7 h 10 min, in the PETG from the sheet above.</p></figcaption></figure><figure class="p5"><div class="foto f5"><img src="../img/frasco.jpg" width="1100" height="910" alt="White threaded tube with a wall mount" loading="lazy"><img class="des" src="../img/desenho_frasco.jpg" alt="" loading="lazy"><button aria-pressed="false">See the design</button></div><figcaption><h3>Probe vial</h3><p>Tube, thread and wall mount in one piece, so the probe stays in glycerin.</p><p class="d">43 g, 3 h 16 min, no supports.</p></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="canal" id="canal">
+  <div class="m">
+    <div class="cab"><h2>The channel: one filament per video</h2><p>The YouTube channel is only about testing filament. Each video takes one spool all the way to the perfect settings, and the failed tries are shown too.</p></div>
+    <div class="cine" id="cine">
+      <div class="esq">
+        <div class="tela">
+          <div class="q on q1"><svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A filament spool and a caliper measuring the strand">
+            <g transform="translate(300 292)"><circle r="196" fill="var(--fil)"/><g fill="none" stroke="#000" stroke-opacity=".16" stroke-width="3"><circle r="186"/><circle r="172"/><circle r="158"/><circle r="144"/><circle r="130"/><circle r="116"/><circle r="102"/></g><use href="#aba" transform="scale(9.4)"/></g>
+            <path d="M300 96C470 60 560 150 700 214" fill="none" stroke="var(--fil)" stroke-width="9" stroke-linecap="round"/>
+            <g transform="translate(700 214) rotate(8)"><path d="M-26-150h52v136l-14 14h-24l-14-14z" fill="#aeb5bd"/><path d="M-26 150h52V26L12 12h-24l-14 14z" fill="#8d959e"/><rect x="26" y="-176" width="34" height="352" rx="3" fill="#cdd2d8"/><g stroke="#5e666f" stroke-width="2"><path d="M50-160h10M50-140h10M50-120h10M50-100h10M50-80h10M50-60h10M50-40h10M50-20h10M50 0h10M50 20h10M50 40h10M50 60h10M50 80h10M50 100h10M50 120h10M50 140h10M50 160h10"/></g><rect x="14" y="-104" width="176" height="104" rx="8" fill="#23272d"/><rect x="30" y="-88" width="144" height="56" rx="4" fill="#c9d6bf"/><text x="102" y="-46" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="42" fill="#16191c">1.75</text><circle cx="52" cy="-15" r="7" fill="#e2332c"/><circle cx="80" cy="-15" r="7" fill="#7b838c"/></g></svg></div>
+          <div class="q"><img src="../img/teste_a.jpg" width="960" height="800" alt="Thin tips with loose strings" loading="lazy"></div>
+          <div class="q tri"><figure><img src="../img/teste_a.jpg" alt="" loading="lazy"><figcaption>250 °C</figcaption></figure><figure><img src="../img/teste_b.jpg" alt="" loading="lazy"><figcaption>235 °C</figcaption></figure><figure><img src="../img/teste_c.jpg" alt="" loading="lazy"><figcaption>235 °C and retraction</figcaption></figure></div>
+          <div class="q"><img src="../img/bandeja.jpg" width="1500" height="633" alt="Printed tray still on the bed" loading="lazy" style="object-position:38% 50%"></div>
+          <div class="q num"><div><b>235 °C</b><span>nozzle, thin tips</span></div><div><b>237 °C</b><span>nozzle, technical part</span></div><div><b>1.2 mm</b><span>retraction, thin tips</span></div><div><b>1.0 mm</b><span>retraction, technical part</span></div></div>
+          <p class="leg" id="leg"></p>
+        </div>
+        <div class="barra"><button id="toca" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="to" d="M6 3.5v17l14-8.5z"/></svg></button><div class="trilha"><button aria-label="The spool arrives"><i></i></button><button aria-label="The difficult part"><i></i></button><button aria-label="One change at a time"><i></i></button><button aria-label="A real part"><i></i></button><button aria-label="The perfect settings"><i></i></button></div></div>
+        <p class="exe">This is not a video yet: it is the script, with photos from the first test.</p>
+      </div>
+      <ol class="caps"><li><button>The spool arrives</button><p>I open it on camera and measure the strand with a caliper. If the brand sent it, I say so right at the start.</p></li><li><button>The difficult part</button><p>The first print is always the same part, with thin tips. If a filament strings, this is where it shows.</p></li><li><button>One change at a time</button><p>Temperature, then retraction, then speed. The tries stay side by side, including the ones that failed.</p></li><li><button>A real part</button><p>The same spool becomes a part that has to work: carry weight, hold a screw, fit the measurements.</p></li><li><button>The perfect settings</button><p>The video ends with the numbers on screen. The same numbers stay on this site, in the sheet, ready to copy.</p></li></ol>
+    </div>
+    <p class="nota">The channel is open and has no videos yet. Subscribe now and you will see the first one: <a href="https://www.youtube.com/@FilamentoaProva">youtube.com/@FilamentoaProva</a></p>
+  </div>
+</section>
+
+<section class="marcas mesa" id="marcas">
+  <div class="m"><h2>Send a spool. In 30&nbsp;days, it has its own sheet here.</h2></div>
+  <div class="prat"><div class="m"><div class="vaga ">White PETG<br>Masterprint<svg viewBox="0 0 48 48" style="--c:#f4f3ee;--aba:#17191c" aria-hidden="true"><use href="#rolo"/></svg></div><div class="vaga livre">Yours<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div><div class="vaga livre">Open<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div><div class="vaga livre">Open<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div><div class="vaga livre">Open<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div><div class="vaga livre">Open<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div><div class="vaga livre">Open<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.4"/><circle cx="24" cy="24" r="5"/></svg></div></div></div>
+  <div class="m">
+    <div class="tres">
+      <div><h3>The brand sends</h3><p>One 1 kg spool, any colour: PLA, PETG, ABS or TPU. End of batch, crooked label, a colour that is not selling or a launch that needs testing are all fine.</p></div>
+      <div><h3>I send back</h3><p>The settings that worked, photos of the parts, a short video on the channel and the sheet published here, with a link to the store. The brand can use all of it freely.</p></div>
+      <div><h3>The deal</h3><p>The sheet always says when a spool was provided, and shows how I got to the settings. If the material has a defect, I tell only the brand, with photos.</p></div>
+    </div>
+    <p class="acoes"><a class="bot" href="https://www.instagram.com/paviani/">Message me on Instagram: @paviani</a><span>Got this link by email? Just reply there.</span></p>
+  </div>
+</section>
+</main>
+
+<footer class="m">
+  <div><h2>Who does the testing</h2><p>I am Marcos Paviani, 36, and I work in IT in Rio Grande do Sul, in the south of Brazil. I design the parts I print, all on the same printer, which arrived on December 1, 2026.</p></div>
+  <div><h2>Coming next</h2><p>In February I start adding toys for autistic children, with free files for anyone to print.</p></div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="aba" viewBox="-24 -24 48 48" overflow="visible" width="48" height="48" x="-24" y="-24"><path fill="var(--aba,#17191c)" fill-rule="evenodd" d="M0-23A23 23 0 1 1 0 23A23 23 0 1 1 0-23ZM-6.6-18.1A19.3 19.3 0 0 1 6.6-18.1L4.4-11.6A12.4 12.4 0 0 0-4.4-11.6ZM12.4-14.8A19.3 19.3 0 0 1 19-3.4L12.3-1.9A12.4 12.4 0 0 0 7.9-9.6ZM19 3.4A19.3 19.3 0 0 1 12.4 14.8L7.9 9.6A12.4 12.4 0 0 0 12.3 1.9ZM6.6 18.1A19.3 19.3 0 0 1-6.6 18.1L-4.4 11.6A12.4 12.4 0 0 0 4.4 11.6ZM-12.4 14.8A19.3 19.3 0 0 1-19 3.4L-12.3 1.9A12.4 12.4 0 0 0-7.9 9.6ZM-19-3.4A19.3 19.3 0 0 1-12.4-14.8L-7.9-9.6A12.4 12.4 0 0 0-12.3-1.9ZM0-5A5 5 0 1 0 0 5A5 5 0 1 0 0-5Z"/></symbol>
+  <symbol id="rolo" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="var(--c,var(--fil))"/><g fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="15.6"/><circle cx="24" cy="24" r="13.2"/></g><use href="#aba" x="24" y="24"/></symbol>
+</svg>
+<script type="application/json" id="tx">{"imp": "Printing in #c, layer #a of #n", "pronto": "Done. Tap another spool to change the colour.", "copiado": "Copied", "nao": "Could not copy", "foto": "See the photo", "proj": "See the design", "pausa": "Pause", "toca": "Play", "cores": ["white", "orange", "yellow", "red", "black", "pink"], "ficha": ["White PETG by Masterprint\n\nNozzle: 235 °C (250 °C for the first millimetre only)\nRetraction: 1.2 mm\nLayer height: 0.2 mm\nOuter wall: 160 mm/s (at most)\nBed: 70 °C, textured PEI plate\nFlow: 0.98\nFan: 10 to 40%, off for the first 3 layers\n\nhttps://marcosropaviani-gif.github.io/filamento-a-prova/en/#ficha", "White PETG by Masterprint\n\nNozzle: 237 °C (250 °C for the first layers only)\nRetraction: 1.0 mm\nLayer height: 0.12 mm\nOuter wall: 60 mm/s\nBed: 70 °C, textured PEI plate\nFlow: 0.98\nFan: 10 to 40%, off for the first 3 layers\n\nhttps://marcosropaviani-gif.github.io/filamento-a-prova/en/#ficha"]}</script>
+<script src="../site.js?v=a7966f0"></script>
+</body>
+</html>
