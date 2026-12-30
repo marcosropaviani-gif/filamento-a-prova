@@ -1,6 +1,6 @@
 # Filamento à Prova
 
-Teste de filamento de impressão 3D em peça de verdade, até a configuração ficar perfeita. Foto, vídeo e ficha.
+Não existe filamento ruim, existe a configuração certa de cada filamento. Teste em peça de verdade, com foto, vídeo e ficha.
 
 - Site: https://marcosropaviani-gif.github.io/filamento-a-prova/
 - English: https://marcosropaviani-gif.github.io/filamento-a-prova/en/

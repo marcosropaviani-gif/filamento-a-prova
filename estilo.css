@@ -30,7 +30,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 #cena{width:100%;height:calc((100vw - 44px)*.36 + 104px)}
 .chapa{height:14px;background:color-mix(in srgb,var(--mesa) 68%,#000);border-top:2px solid color-mix(in srgb,var(--mesa) 70%,#fff);transition:background-color .9s,border-color .9s}
 .abre{display:grid;gap:30px;padding-block:26px 40px}
-.frase{font-size:clamp(23px,2.5vw,33px);line-height:1.24;font-weight:500;max-width:23em}
+.frase{font-size:clamp(32px,3.7vw,50px);line-height:1.03;font-stretch:78%;font-weight:800;letter-spacing:-.008em;max-width:16em;text-wrap:balance}
+.apoio{margin-top:14px;max-width:32em;font-size:clamp(18px,1.45vw,20px);line-height:1.45}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:26px}
 .bot{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:var(--fil);color:var(--txf);font-weight:700;text-decoration:none;transition:transform .15s,background-color .9s,color .4s}
 .bot:hover{transform:translateY(-2px)}.bot:active{transform:none}
